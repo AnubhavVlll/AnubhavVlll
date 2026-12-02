@@ -1,88 +1,90 @@
+
 <h1 align="center">Hi, I'm Anubhav Verma 👋</h1>
 
-<h3 align="center">AI Governance & Delivery Specialist &nbsp;·&nbsp; Responsible AI Project Management &nbsp;·&nbsp; EU AI Act · NIST AI RMF · DPDP Act</h3>
+<h3 align="center">Associate Product Manager | AI Product & Project Management | Business Analysis</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anubhav01verma/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Anubhav%20Verma-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Anubhav%20Verma-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:verma01anubhav@gmail.com">
-    <img src="https://img.shields.io/badge/Email-verma01anubhav%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Location-Lucknow%2C%20India-FF9933?style=flat-square" />
-  <img src="https://img.shields.io/badge/Open%20to-AI%20Project%20Mgmt%20%7C%20AI%20Governance%20%7C%20AI%20Safety-22C55E?style=flat-square" />
+  <img src="https://img.shields.io/badge/Location-Lucknow%2C%20India-FF9933?style=flat-square" alt="Location" />
+  <img src="https://img.shields.io/badge/Open%20to-AI%20Product%20%7C%20Project%20Management-22C55E?style=flat-square" alt="Open to Opportunities" />
 </p>
 
 ---
 
 ## About Me
 
-AI systems are being deployed faster than organisations can govern — or deliver — them safely. I close both gaps at once.
+I work at the intersection of business, technology, and product delivery; translating business problems into actionable product solutions.
 
-I'm a Business Analyst managing the delivery of AI-native product features end-to-end: scoping requirements, sequencing sprints across engineering, legal, and executive stakeholders, and embedding risk and compliance checkpoints directly into the delivery pipeline — not bolted on after launch.
+I'm an Associate Business Analyst, where I support AI-enabled product development and coordinate cross-functional delivery across international and government projects.
 
-My approach is practical, not theoretical: I translate **NIST AI RMF** and **EU AI Act** requirements into sprint-level delivery constraints, build bias validation checkpoints into data pipelines, and manage cross-functional teams to ship automated decision systems that stay auditable, explainable, and compliant — on schedule.
+My experience includes coordinating 47+ projects, including 40+ international engagements, while managing 7–8 concurrent initiatives. I work with business stakeholders, developers, designers, and technical leads to define requirements, evaluate solutions, and turn ideas into development-ready specifications.
 
-Currently targeting roles in:
-- 📋 **AI Project Management** — Associate AI PM (Project), Technical Delivery Lead, AI Program Coordinator
-- 🛡️ **AI Governance** — Governance Analyst, Responsible AI Consultant
-- 🔬 **AI Safety** — Safety Analyst, Policy & Risk Analyst
+From understanding customer problems and mapping user journeys to preparing functional specifications, evaluating AI capabilities, and coordinating product delivery, I enjoy working across the entire product development lifecycle.
+
+I believe great products are built by understanding the problem deeply, aligning the right people, and translating ideas into solutions that deliver measurable business value.
+
+Currently exploring opportunities in:
+
+- 📦 **AI Product Management** — Associate Product Manager, AI Product Analyst
+- 🚀 **AI Project & Program Management** — Associate Project Manager, AI Project Coordinator
+- 🤖 **AI Product & Business Analysis** — AI Business Analyst, Product Analyst
 
 ---
 
 ## 🔍 Areas of Focus
 
-| Domain | What I work on |
+| Domain | What I Work On |
 |---|---|
-| **AI Project Delivery** | Cross-functional sprint sequencing, requirements scoping, risk-gated release planning |
-| **AI Governance** | NIST AI RMF, EU AI Act & DPDP Act compliance, AI risk registers, model governance frameworks |
-| **Responsible AI** | Bias mitigation, algorithmic fairness, explainability (XAI), data privacy |
-| **AI Product Support** | LLM feature requirements, technical specifications, PRD authorship |
-| **Stakeholder Management** | C-suite advisory, cross-functional alignment, delivery-side requirements engineering |
+| **AI Product Management** | AI/LLM feature evaluation, product requirements analysis, solution evaluation, and product enhancement recommendations |
+| **Product Discovery & Analysis** | Business problem identification, requirements elicitation, user journeys, workflows, and use-case analysis |
+| **Project & Delivery Management** | Sprint coordination, task allocation, risk and dependency tracking, change management, and delivery follow-ups |
+| **Business Analysis** | BRD, FRD, SRS, user stories, use cases, acceptance criteria, and functional specifications |
+| **AI Governance & Responsible AI** | Responsible AI principles, AI use-case documentation, risk identification, risk classification concepts, and regulatory awareness |
+| **Stakeholder Management** | Client communication, cross-functional coordination, requirement clarification, and business–technology alignment |
 
 ---
 
 ## 🛠️ Skills & Tools
 
-**AI Project Management & Delivery**
-`Cross-Functional Delivery` `Sprint Planning` `Agile / Scrum` `Risk-Gated Release Planning` `Requirements Scoping` `Stakeholder Coordination`
+### Product & Business Analysis
 
-**AI Governance & Ethics**
-`AI Governance` `Responsible AI` `EU AI Act` `NIST AI RMF` `India DPDP Act` `Bias Mitigation` `Algorithmic Fairness` `Explainable AI (XAI)` `AI Risk Management` `AI Policy & Regulation`
+`Product Requirements Analysis` `Requirements Elicitation` `Requirements Prioritization` `Business Process Analysis` `User Stories` `Use Cases` `Acceptance Criteria` `BRD` `FRD` `SRS` `UAT` `Solution Analysis` `Technical Feasibility Assessment`
 
-**AI Product Support**
-`Product Requirements Documentation` `User Story Mapping` `LLM Feature Requirements` `Technical Specifications`
+### AI Product & Technical Analysis
 
-**Data & Analytics**
-`Python` `SQL` `Power BI` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Excel` `MySQL` `Jupyter`
+`AI/LLM Feature Evaluation` `AI Use-Case Analysis` `Third-Party AI/API Integration Analysis` `Workflow Analysis` `Technical Documentation` `Responsible AI Principles` `AI Risk Identification`
 
-**Frameworks & Standards**
-`NIST AI RMF` `EU AI Act` `India DPDP Act` `GDPR` `ISO 42001` `Responsible AI (Google/Microsoft)`
+### Project & Stakeholder Management
 
----
+`Project Coordination` `Sprint Coordination` `Agile / SDLC` `Task Assignment` `Stakeholder Management` `Change Management` `Risk & Dependency Tracking` `Delivery Coordination` `Cross-Functional Collaboration`
 
-## ✍️ Writing & Thought Leadership
+### Design & Prototyping
 
-I write about AI governance, responsible AI delivery, and the policy landscape — with a focus on what it means for Indian tech companies operating in global markets.
+`Figma` `Wireframing` `Prototyping` `User Flows` `User Journey Mapping` `Workflow Design`
 
-📌 **Latest:**
-- [Wrote a piece on model cards for AI teams — covers what compliance teams are (still) missing](https://www.linkedin.com/posts/anubhav01verma_wrote-a-piece-on-model-cards-for-ai-teams-ugcPost-7469814790828347393--dvG/)
-- [Your Team Built an AI Model. Can Anyone Explain What It Actually Does?](https://www.linkedin.com/pulse/your-team-built-ai-model-can-anyone-explain-what-actually-verma-sdegc/)
+### Tools & AI Productivity
 
-Topics I cover:
-- EU AI Act, NIST AI RMF & DPDP Act in practice
-- Delivering AI projects without compromising governance
-- AI governance for Indian SaaS companies going global
-- Why AI governance is a delivery problem, not just a legal one
+`Jira` `Basecamp` `Confluence` `Slack` `Miro` `Lucidchart` `ChatGPT` `Claude` `Kimi` `Lovable` `Stitch` `Gamma` `AI-Assisted Research` `Documentation` `Requirements Analysis`
+
+### AI Governance & Regulatory Awareness
+
+`Responsible AI` `EU AI Act` `India DPDP Act` `AI Risk Classification` `AI Use-Case Documentation` `AI Risk Identification & Documentation`
 
 ---
 
 ## 📬 Let's Connect
 
-I'm open to conversations about AI project delivery, responsible AI governance, and AI safety roles. If you're building or shipping AI systems that need to move fast and stay accountable — let's talk.
+I'm interested in building AI-enabled products, solving meaningful business problems, and working with teams that turn ideas into impactful solutions.
+
+If you're working on AI products, product management, or technology-driven business transformation, let's connect.
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/anubhav01verma/)
-- 📧 verma01anubhav@gmail.com
+- 📧 [Email](mailto:verma01anubhav@gmail.com)
 
 ---
 
