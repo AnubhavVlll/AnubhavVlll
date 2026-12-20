@@ -22,7 +22,7 @@ I work at the intersection of business, technology, and product delivery; transl
 
 I'm an Associate Business Analyst, where I support AI-enabled product development and coordinate cross-functional delivery across international and government projects.
 
-My experience includes coordinating 47+ projects, including 40+ international engagements, while managing 7–8 concurrent initiatives. I work with business stakeholders, developers, designers, and technical leads to define requirements, evaluate solutions, and turn ideas into development-ready specifications.
+My experience includes coordinating 10+ projects, including 40+ international engagements, while managing 7–8 concurrent initiatives. I work with business stakeholders, developers, designers, and technical leads to define requirements, evaluate solutions, and turn ideas into development-ready specifications.
 
 From understanding customer problems and mapping user journeys to preparing functional specifications, evaluating AI capabilities, and coordinating product delivery, I enjoy working across the entire product development lifecycle.
 
